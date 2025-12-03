@@ -1,0 +1,48 @@
+// {
+//   "compilerOptions": {
+//     // File Layout
+//     "rootDir": "src",
+//     "outDir": "dist",
+
+//     // Environment Settings
+//     "module": "CommonJS",
+//     "target": "ES2022",
+//     "moduleResolution": "node",
+//     "esModuleInterop": true,
+//     "allowSyntheticDefaultImports": true,
+
+//     // Type Checking
+//     "strict": true,
+//     "noUncheckedIndexedAccess": true,
+//     "exactOptionalPropertyTypes": true,
+//     "skipLibCheck": true,
+
+//     // Output & Source Maps
+//     "sourceMap": true,
+//     "declaration": true,
+//     "declarationMap": true,
+
+//     // JSX (chỉ cần nếu dùng React trong backend, có thể giữ hoặc xóa)
+//     "jsx": "react-jsx"
+//   },
+//   "include": ["src/**/*"],
+//   "exclude": ["node_modules", "dist"]
+// }
+{
+  "compilerOptions": {
+    "module": "CommonJS",
+    "target": "ES2022",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strict": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "skipLibCheck": true,
+    "sourceMap": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

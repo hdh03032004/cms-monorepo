@@ -1,0 +1,30 @@
+#backend
+npm init -y
+
+npm install @nestjs/core @nestjs/common @nestjs/platform-express reflect-metadata rxjs
+npm install express @trpc/server zod prisma
+
+npm install -D typescript ts-node-dev @types/node @types/express
+
+npx tsc --init
+
+mkdir src
+mkdir src/trpc
+
+npm install @nestjs/common@latest @nestjs/core@latest @nestjs/platform-express@latest
+
+#front end
+bun create next-app . --ts --app
+
+bun add -d tailwindcss postcss autoprefixer
+
+bun x tailwindcss init -p
+
+bun add @radix-ui/react-accordion @radix-ui/react-dialog @radix-ui/react-tooltip
+
+bun add @trpc/client @trpc/react-query @tanstack/react-query zod
+
+npm install -D @types/react @types/react-dom @types/node
+
+
+
